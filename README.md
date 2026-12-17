@@ -38,7 +38,7 @@ What's new in each version: [Version history](CHANGELOG.md).
 Download UnitCtrl only from this page's [Releases](https://github.com/techinfo-apps/UnitCtrl/releases) or the official site https://techinfo-apps.github.io/ — the Releases page shows each file's SHA-256, so you can check a download wasn't changed.
 
 ### Mac
-Download **UnitCtrl-1.5.dmg** from [Releases](https://github.com/techinfo-apps/UnitCtrl/releases), open it and drag UnitCtrl to Applications. macOS 14 or later, Apple silicon or Intel.
+Download **UnitCtrl-1.6.dmg** from [Releases](https://github.com/techinfo-apps/UnitCtrl/releases), open it and drag UnitCtrl to Applications. macOS 14 or later, Apple silicon or Intel.
 
 The app isn't notarized by Apple yet, so macOS stops it the first time. On macOS 14: **right-click UnitCtrl → Open → Open**. On macOS 15 and later: open it once, then go to **System Settings → Privacy & Security**, scroll down and click **Open Anyway** next to UnitCtrl. It needs [adb](https://developer.android.com/tools/releases/platform-tools) (`brew install --cask android-platform-tools`) for USB setup; it tells you if it's missing.
 
@@ -57,10 +57,7 @@ Ubuntu 24.04+ / Debian 13+: download **unitctrl_1.0.0_amd64.deb** (or **_arm64.d
 Finding devices on your Wi‑Fi uses Avahi (`avahi-utils`); the .deb installs it, and without it you can add a device by its IP address. Live screen, typing and sound over your network work today; USB features come later.
 
 ### Android
-UnitCtrl for Android is in a **closed test on Google Play** right now. To join:
-1. Join the test group: https://groups.google.com/g/unitctrl-testers
-2. Open https://play.google.com/apps/testing/app.unitctrl and tap “Become a tester”
-3. Install UnitCtrl from Google Play with the same Google account
+UnitCtrl for Android is free on **Google Play**: https://play.google.com/store/apps/details?id=app.unitctrl
 
 Android 10 or later.
 

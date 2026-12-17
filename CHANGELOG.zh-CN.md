@@ -2,9 +2,13 @@
 
 [English](CHANGELOG.md) · **简体中文** · [繁體中文](CHANGELOG.zh-TW.md) · [日本語](CHANGELOG.ja.md)
 
-每个版本加了什么。下载：[Releases](https://github.com/techinfo-apps/UnitCtrl/releases)（Mac、Windows、Linux）· 安卓：Google Play 封闭测试（[加入方法](README.zh-CN.md#安卓)）。
+每个版本加了什么。下载：[Releases](https://github.com/techinfo-apps/UnitCtrl/releases)（Mac、Windows、Linux）· 安卓：[Google Play](https://play.google.com/store/apps/details?id=app.unitctrl)。
 
 ## Mac
+
+### 1.6 — 2026-12-17
+- 共享文件夹：文件夹里指向隐藏文件的链接也不再共享出去，和隐藏文件本身一样。
+- 配合安卓端 1.17；全面检查后修了几处小问题。
 
 ### 1.5 — 2026-11-26
 - **发到相册，拖动就能选**：在网格上拖过一片就全选上，从已选的照片上开始拖就取消；拖到上下边缘会自己滚动。
@@ -52,7 +56,14 @@
 ### 1.0 — 2026-10-21
 - 第一个公开测试版。在 Linux 电脑上走家里的网络查看并控制安卓设备：鼠标当手指、任何语言打字、滚动和双指缩放、返回 / 主屏幕 / 最近任务、声音在电脑上放（或只在电脑上放）、画面三档、显示延迟 / 往返时间 / 帧率。Ubuntu / Debian 用 .deb，其他发行版用 AppImage，x64 和 ARM64 都有。
 
-## 安卓（Google Play 封闭测试）
+## 安卓（Google Play）
+
+### 1.17.1 — 2026-12-17（Google Play 陆续推送）
+- 修好了手机重启后、第一次解锁前，远程触控服务反复崩溃的问题。
+- 连接更稳；看画面页适配安卓 15 及以上的全面屏；拒绝过的配对请求一分钟内不再打扰。
+
+### 1.17 — 2026-12-16
+- 手机地址上的网页（用浏览器传照片和剪贴板）现在要先在手机上允许这台设备，和 Mac 一样。
 
 ### 1.16 — 2026-11-26
 - “允许”请求会一直留在通知栏里等你回答，不再几秒钟就消失；一分钟没人点会自己撤掉。

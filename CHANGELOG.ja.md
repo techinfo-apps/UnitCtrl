@@ -2,9 +2,13 @@
 
 [English](CHANGELOG.md) · [简体中文](CHANGELOG.zh-CN.md) · [繁體中文](CHANGELOG.zh-TW.md) · **日本語**
 
-各バージョンで追加されたもの。ダウンロード：[Releases](https://github.com/techinfo-apps/UnitCtrl/releases)（Mac、Windows、Linux）· Android：Google Play のクローズドテスト（[参加方法](README.ja.md#android)）。
+各バージョンで追加されたもの。ダウンロード：[Releases](https://github.com/techinfo-apps/UnitCtrl/releases)（Mac、Windows、Linux）· Android：[Google Play](https://play.google.com/store/apps/details?id=app.unitctrl)。
 
 ## Mac
+
+### 1.6 — 2026-12-17
+- 共有フォルダ：フォルダ内で隠しファイルを指すリンクも、隠しファイルと同じく共有しません。
+- Android 版 1.17 に対応。アプリ全体を点検して見つかった小さな問題を直しました。
 
 ### 1.5 — 2026-11-26
 - **写真へ送る：ドラッグで選択**：グリッドの上をドラッグすると一続きの写真をまとめて選択、選択済みの写真から始めると解除。上下の端までドラッグすると自動でスクロールします。
@@ -52,7 +56,14 @@
 ### 1.0 — 2026-10-21
 - 最初の公開テスト版。Linux PC から自宅のネットワーク経由で Android 端末を見て操作できます：マウスを指として、どの言語でも文字入力、スクロールとピンチ、戻る / ホーム / 最近のアプリ、PC で音を再生（PC だけでも可）、画質 3 段階、遅延 / 往復時間 / フレームレートの表示。Ubuntu / Debian 向けの .deb と、その他のディストリビューション向けの AppImage（x64、ARM64）。
 
-## Android（Google Play のクローズドテスト）
+## Android（Google Play）
+
+### 1.17.1 — 2026-12-17（Google Play で順次配信）
+- スマホを再起動して最初にロック解除するまでの間、リモートタッチのサービスが落ち続ける問題を直しました。
+- 接続がより安定。画面ビューが Android 15 以降の全画面表示に対応。断ったペアリング要求は 1 分間もう表示されません。
+
+### 1.17 — 2026-12-16
+- スマホのアドレスで開くページ（ブラウザから写真やクリップボードを送る）も、Mac と同じく先にスマホ側でその端末を許可する必要があります。
 
 ### 1.16 — 2026-11-26
 - 「許可」の通知は数秒で消えず、答えるまで通知欄に残ります。1 分たつと自動で取り消されます。

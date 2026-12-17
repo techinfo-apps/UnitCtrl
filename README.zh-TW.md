@@ -38,7 +38,7 @@
 只從這裡的 [Releases](https://github.com/techinfo-apps/UnitCtrl/releases) 或官網 https://techinfo-apps.github.io/ 下載統一控制。Releases 頁面上每個檔案都標著 SHA-256，可以核對下載的檔案沒被改過。
 
 ### Mac
-到 [Releases](https://github.com/techinfo-apps/UnitCtrl/releases) 下載 **UnitCtrl-1.5.dmg**，打開後把統一控制拖進「應用程式」。需要 macOS 14 以上，Apple 晶片和 Intel 都可以。
+到 [Releases](https://github.com/techinfo-apps/UnitCtrl/releases) 下載 **UnitCtrl-1.6.dmg**，打開後把統一控制拖進「應用程式」。需要 macOS 14 以上，Apple 晶片和 Intel 都可以。
 
 這個 App 還沒經過 Apple 公證，第一次打開時 macOS 會擋一下。macOS 14：**按右鍵點統一控制 → 打開 → 打開**。macOS 15 及以後：先打開一次，再到**系統設定 → 隱私權與安全性**，往下捲，點統一控制旁邊的**強制打開**。插線設定時需要 [adb](https://developer.android.com/tools/releases/platform-tools)（`brew install --cask android-platform-tools`），沒裝的話 App 會提示你。
 
@@ -57,10 +57,7 @@ Ubuntu 24.04 起 / Debian 13 起：從 [Releases](https://github.com/techinfo-ap
 在 Wi‑Fi 裡自動尋找裝置需要 Avahi（`avahi-utils`），安裝 .deb 時會一起裝好；沒有它也可以依 IP 位址新增裝置。目前可以透過區域網路看畫面、打字、聽聲音；接線的功能之後再加。
 
 ### Android
-Android 版現在在 **Google Play 封閉測試**中。加入方法：
-1. 加入測試群組：https://groups.google.com/g/unitctrl-testers
-2. 打開 https://play.google.com/apps/testing/app.unitctrl ，點「成為測試人員」
-3. 用同一個 Google 帳號在 Google Play 安裝統一控制
+Android 版在 **Google Play** 免費下載：https://play.google.com/store/apps/details?id=app.unitctrl
 
 需要 Android 10 以上。
 

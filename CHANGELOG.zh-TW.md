@@ -2,9 +2,13 @@
 
 [English](CHANGELOG.md) · [简体中文](CHANGELOG.zh-CN.md) · **繁體中文** · [日本語](CHANGELOG.ja.md)
 
-每個版本加了什麼。下載：[Releases](https://github.com/techinfo-apps/UnitCtrl/releases)（Mac、Windows、Linux）· Android：Google Play 封閉測試（[加入方法](README.zh-TW.md#android)）。
+每個版本加了什麼。下載：[Releases](https://github.com/techinfo-apps/UnitCtrl/releases)（Mac、Windows、Linux）· Android：[Google Play](https://play.google.com/store/apps/details?id=app.unitctrl)。
 
 ## Mac
+
+### 1.6 — 2026-12-17
+- 共享資料夾：資料夾裡指向隱藏檔案的連結也不再共享出去，和隱藏檔案本身一樣。
+- 配合 Android 端 1.17；全面檢查後修了幾處小問題。
 
 ### 1.5 — 2026-11-26
 - **傳到相簿，拖曳就能選**：在網格上拖過一片就全選上，從已選的照片開始拖就取消；拖到上下邊緣會自己捲動。
@@ -52,7 +56,14 @@
 ### 1.0 — 2026-10-21
 - 第一個公開測試版。在 Linux 電腦上透過家裡的網路查看並控制 Android 裝置：滑鼠當手指、任何語言打字、捲動和雙指縮放、返回 / 主畫面 / 最近使用、聲音在電腦上播放（或只在電腦上播放）、畫面三檔、顯示延遲 / 往返時間 / 幀率。Ubuntu / Debian 用 .deb，其他發行版用 AppImage，x64 和 ARM64 都有。
 
-## Android（Google Play 封閉測試）
+## Android（Google Play）
+
+### 1.17.1 — 2026-12-17（Google Play 陸續推送）
+- 修好了手機重新開機後、第一次解鎖前，遠端觸控服務反覆當掉的問題。
+- 連線更穩；看畫面頁適配 Android 15 以上的全螢幕；拒絕過的配對請求一分鐘內不再打擾。
+
+### 1.17 — 2026-12-16
+- 手機位址上的網頁（用瀏覽器傳照片和剪貼簿）現在要先在手機上允許這台裝置，和 Mac 一樣。
 
 ### 1.16 — 2026-11-26
 - 「允許」請求會一直留在通知欄裡等你回答，不再幾秒鐘就消失；一分鐘沒人按會自己撤掉。

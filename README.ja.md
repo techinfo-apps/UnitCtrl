@@ -38,7 +38,7 @@
 UnitCtrl のダウンロードは、このページの [Releases](https://github.com/techinfo-apps/UnitCtrl/releases) か公式サイト https://techinfo-apps.github.io/ からだけにしてください。Releases には各ファイルの SHA-256 が表示されるので、改ざんされていないか確認できます。
 
 ### Mac
-[Releases](https://github.com/techinfo-apps/UnitCtrl/releases) から **UnitCtrl-1.5.dmg** をダウンロードして開き、UnitCtrl をアプリケーションフォルダにドラッグします。macOS 14 以降、Apple シリコンと Intel に対応。
+[Releases](https://github.com/techinfo-apps/UnitCtrl/releases) から **UnitCtrl-1.6.dmg** をダウンロードして開き、UnitCtrl をアプリケーションフォルダにドラッグします。macOS 14 以降、Apple シリコンと Intel に対応。
 
 このアプリはまだ Apple の公証を受けていないため、初回は macOS に止められます。macOS 14：**UnitCtrl を右クリック → 開く → 開く**。macOS 15 以降：一度開いてから **システム設定 → プライバシーとセキュリティ** を下にスクロールし、UnitCtrl の横の **このまま開く** をクリックしてください。USB で設定するには [adb](https://developer.android.com/tools/releases/platform-tools)（`brew install --cask android-platform-tools`）が必要です。入っていなければアプリが知らせます。
 
@@ -57,10 +57,7 @@ Ubuntu 24.04 以降 / Debian 13 以降：[Releases](https://github.com/techinfo-
 Wi‑Fi 上の端末を自動で見つけるには Avahi（`avahi-utils`）を使います。.deb を入れると一緒に入ります。なくても IP アドレスで端末を追加できます。今はローカルネットワーク経由の画面表示、文字入力、音が使えます。USB の機能は今後追加します。
 
 ### Android
-Android 版はいま **Google Play のクローズドテスト**中です。参加方法：
-1. テストグループに参加：https://groups.google.com/g/unitctrl-testers
-2. https://play.google.com/apps/testing/app.unitctrl を開き、「テスターになる」をタップ
-3. 同じ Google アカウントで Google Play から UnitCtrl をインストール
+Android 版は **Google Play** で無料で入手できます：https://play.google.com/store/apps/details?id=app.unitctrl
 
 Android 10 以降。
 

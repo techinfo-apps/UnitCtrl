@@ -2,9 +2,13 @@
 
 **English** · [简体中文](CHANGELOG.zh-CN.md) · [繁體中文](CHANGELOG.zh-TW.md) · [日本語](CHANGELOG.ja.md)
 
-What each version added. Downloads: [Releases](https://github.com/techinfo-apps/UnitCtrl/releases) (Mac, Windows, Linux) · Android: Google Play closed test ([how to join](README.md#android)).
+What each version added. Downloads: [Releases](https://github.com/techinfo-apps/UnitCtrl/releases) (Mac, Windows, Linux) · Android: [Google Play](https://play.google.com/store/apps/details?id=app.unitctrl).
 
 ## Mac
+
+### 1.6 — 2026-12-17
+- Shared folders: a link inside a shared folder that points at a hidden file is left out too, as hidden files already were.
+- Ready for UnitCtrl 1.17 on Android; small fixes found in a check of the whole app.
 
 ### 1.5 — 2026-11-26
 - **Send to Photos, pick by dragging**: drag across the grid to choose a run of photos, drag from a chosen one to take them out; the grid scrolls by itself at its edges.
@@ -52,7 +56,14 @@ What each version added. Downloads: [Releases](https://github.com/techinfo-apps/
 ### 1.0 — 2026-10-21
 - First public test. See and control your Android devices from a Linux PC over your home network: the mouse as a finger, typing in any language, scrolling and pinch, Back / Home / Recents, sound on the PC (or only on the PC), three picture levels, delay / round trip / frame rate shown. .deb for Ubuntu / Debian and an AppImage for other distributions, x64 and ARM64.
 
-## Android (Google Play closed test)
+## Android (Google Play)
+
+### 1.17.1 — 2026-12-17 (rolling out on Google Play)
+- Fixed remote touch crashing again and again after the phone restarted, before it was unlocked the first time.
+- Steadier connections; the viewer fits Android 15+ edge-to-edge screens; a pairing request you turned down won't come back for a minute.
+
+### 1.17 — 2026-12-16
+- The page at the phone's address (photos and clipboard from a browser) now asks you to allow the device first, like the Mac does.
 
 ### 1.16 — 2026-11-26
 - The “Allow” request stays in your notifications until you answer, instead of disappearing after a few seconds; it goes away by itself after a minute.
